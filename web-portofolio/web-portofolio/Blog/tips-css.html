@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tips CSS untuk Pemula — Rio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Navigasi utama">
+        <a class="logo" href="../index.html">rio<span>.</span></a>
+        <ul class="nav-links nav-simple">
+          <li><a href="../index.html#blog" class="nav-contact">← Semua tulisan</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <article class="post">
+        <p class="eyebrow">BLOG</p>
+        <h1>Tips CSS untuk Pemula</h1>
+        <p class="post-meta">20 November 2026 · 4 menit baca</p>
+
+        <p>
+          CSS terasa membingungkan di awal. Berikut beberapa kebiasaan kecil
+          yang membantu saya membuat tampilan web lebih rapi.
+        </p>
+
+        <h2>1. Pakai box-sizing: border-box</h2>
+        <p>
+          Dengan aturan ini, padding dan border dihitung di dalam lebar elemen,
+          sehingga ukuran lebih mudah diprediksi.
+        </p>
+        <pre>* {
+  box-sizing: border-box;
+}</pre>
+
+        <h2>2. Simpan warna di variabel</h2>
+        <p>
+          Dengan variabel CSS, mengganti warna utama cukup dilakukan di satu
+          tempat.
+        </p>
+        <pre>:root {
+  --accent: #75ead8;
+}
+a { color: var(--accent); }</pre>
+
+        <h2>3. Pelajari Flexbox dan Grid</h2>
+        <p>
+          Flexbox cocok untuk menata elemen dalam satu baris atau kolom,
+          sedangkan Grid cocok untuk tata letak dua dimensi seperti galeri
+          atau kartu proyek.
+        </p>
+
+        <h2>4. Cek tampilan di HP</h2>
+        <p>
+          Banyak pengunjung membuka web lewat ponsel. Buka DevTools di browser
+          dan coba mode responsif untuk melihat hasilnya di layar kecil.
+        </p>
+
+        <a class="text-link" href="../index.html#blog">← Kembali ke portofolio</a>
+      </article>
+    </main>
+
+    <footer class="footer container">
+      <a class="logo" href="../index.html">rio<span>.</span></a>
+      <p>Designed &amp; built by Rio · <span id="year"></span></p>
+      <a href="#" class="back-top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
